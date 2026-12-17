@@ -42,7 +42,7 @@
         }
     </script>
 
-    {{ range .Site.Data.research }}
+    {{ range hugo.Data.research }}
     {{ $.Scratch.Set "count" 0 }}
 
     <h2 id="WorkingPapers">Working Papers</h2>
